@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f2" />
+    <meta name="description" content="Jordan Lee is a full-stack developer creating thoughtful, accessible web experiences and digital products." />
+    <meta property="og:title" content="Jordan Lee — Full-stack developer" />
+    <meta property="og:description" content="Thoughtful digital products, built with care." />
+    <meta property="og:type" content="website" />
+    <title>Jude Praise — Full-stack developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              paper: "#f7f7f2",
+              ink: "#19251f",
+              moss: "#255744",
+              lime: "#c6f36b",
+              muted: "#6b746e",
+              line: "#e5e7df"
+            },
+            fontFamily: {
+              sans: ["DM Sans", "sans-serif"],
+              display: ["Manrope", "sans-serif"],
+              mono: ["DM Mono", "monospace"]
+            }
+          }
+        }
+      };
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-paper font-sans text-ink antialiased" data-github-user="YOUR_GITHUB_USERNAME">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10" aria-label="Main navigation">
+        <a href="#home" class="brand font-display" aria-label="Jordan Lee, home">j<span>.</span>lee</a>
+        <button id="menu-toggle" class="menu-toggle md:hidden" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+        </button>
+        <div id="nav-links" class="nav-links">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#journal">Journal</a>
+          <a href="#contact" class="nav-contact">Let’s talk <span aria-hidden="true">↗</span></a>
+          <button id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" title="Toggle color theme">
+            <svg class="sun-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero-section mx-auto grid max-w-7xl items-center gap-12 px-6 pb-24 pt-16 lg:grid-cols-[1.05fr_.95fr] lg:px-10 lg:pb-32 lg:pt-20">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="availability-dot"></span> AVAILABLE FOR SELECT PROJECTS</div>
+          <h1 class="mt-7 font-display text-5xl font-semibold leading-[1.08] tracking-[-.055em] sm:text-6xl lg:text-[4.65rem]">
+            Building digital<br />things with <span class="highlight">purpose.</span>
+          </h1>
+          <p class="mt-7 max-w-xl text-lg leading-8 text-muted">
+            Hey, I’m <strong class="font-semibold text-ink">Jude Praise</strong> — a
+            <span id="typed-title" class="typed-title">full-stack developer</span> who turns complex ideas into simple, useful experiences.
+          </p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="#contact" class="button button-dark">Let’s work together <span aria-hidden="true">↗</span></a>
+            <a href="#work" class="button button-light">Explore my work <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-meta mt-12 flex flex-wrap items-center gap-x-7 gap-y-4">
+            <div class="social-links" aria-label="Social profiles">
+              <a href="https://github.com/YOUR_GITHUB_USERNAME" aria-label="GitHub" target="_blank" rel="noreferrer">GH</a>
+              <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" aria-label="LinkedIn" target="_blank" rel="noreferrer">in</a>
+              <a href="mailto:judeidemudia@gmail.com" aria-label="Email">✉</a>
+            </div>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <span class="location-label"><span aria-hidden="true">⌖</span> Based in Nigeria</span>
+            <button id="download-cv" class="text-link">Download résumé <span aria-hidden="true">↓</span></button>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Portrait of Jordan Lee">
+          <div class="hero-image-wrap">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Portrait of Jude Praise" class="hero-image" />
+            <div class="image-note"><span class="note-spark">✳</span><span>Curious by nature.<br />Developer by choice.</span></div>
+          </div>
+          <div class="hero-sticker" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><defs><path id="circlePath" d="M 60,60 m -42,0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0"/></defs><text><textPath href="#circlePath">DESIGN · BUILD · LEARN · REPEAT · </textPath></text></svg>
+            <span>✳</span>
+          </div>
+          <div class="floating-card"><span class="floating-icon">✳</span><span>Making the web<br /><strong>a little more human.</strong></span></div>
+        </div>
+      </section>
+
+      <div class="ticker" aria-label="Specialties">
+        <div class="ticker-track" aria-hidden="true">
+          <span>Thoughtful design</span><i>✳</i><span>Clean code</span><i>✳</i><span>Curious minds</span><i>✳</i><span>Better experiences</span><i>✳</i><span>Thoughtful design</span><i>✳</i><span>Clean code</span><i>✳</i><span>Curious minds</span><i>✳</i><span>Better experiences</span><i>✳</i>
+        </div>
+      </div>
+
+      <section id="about" class="section-wrap mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-32">
+        <div class="section-heading reveal">
+          <span class="eyebrow">01 / A LITTLE ABOUT ME</span>
+          <h2 class="section-title">A developer who<br /><span class="serif-italic">cares about the details.</span></h2>
+        </div>
+        <div class="about-grid mt-14 grid gap-12 lg:grid-cols-[1.1fr_.9fr]">
+          <div class="reveal">
+            <p class="about-lead">I believe the best digital experiences feel effortless — even when the work behind them is anything but.</p>
+            <p class="body-copy mt-5">My path into software started with a curiosity about how things work. That curiosity grew into a love for building on the web: first small experiments, then products used by real people. Today, I bring a product-minded approach to every line of code, balancing thoughtful engineering with a deep respect for the people on the other side of the screen.</p>
+            <p class="body-copy mt-4">I’m happiest untangling a tricky problem, collaborating with kind people, and learning something new along the way. Away from the keyboard, you'll find me studying about the charts or working on side projects.</p>
+            <a class="text-link mt-7 inline-flex" href="#contact">A bit more about how I work <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="about-aside reveal">
+            <div class="quote-mark">“</div>
+            <blockquote>Good software solves the right problem. Great software makes the solution feel obvious.</blockquote>
+            <div class="quote-author"><span class="quote-avatar">JL</span><span>Jude Praise <small>Developer, lifelong learner</small></span></div>
+            <div class="about-facts">
+              <div><strong>5<span>+</span></strong><small>Years building for the web</small></div>
+              <div><strong>24</strong><small>Projects shipped with care</small></div>
+              <div><strong>12</strong><small>Happy teams collaborated with</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="skills-section">
+        <div class="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-28">
+          <div class="section-heading reveal">
+            <span class="eyebrow">02 / MY TOOLKIT</span>
+            <h2 class="section-title">Good tools. <span class="serif-italic">Better thinking.</span></h2>
+            <p class="body-copy mt-4 max-w-xl">A flexible toolkit for building reliable, accessible products — and the judgment to know which tool fits the job.</p>
+          </div>
+          <div class="skill-grid mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <article class="skill-card reveal"><span class="skill-number">01</span><h3>Frontend</h3><p>Crafting fast, accessible interfaces that feel great on every screen.</p><div class="tag-list"><span>HTML &amp; CSS</span><span>JavaScript</span><span>React</span><span>Tailwind CSS</span></div></article>
+            <article class="skill-card reveal"><span class="skill-number">02</span><h3>Backend</h3><p>Building resilient services and APIs that scale with your product.</p><div class="tag-list"><span>Node.js</span><span>Express</span><span>REST APIs</span></div></article>
+            <article class="skill-card reveal"><span class="skill-number">03</span><h3>Data &amp; storage</h3><p>Making data models that make sense now and stay maintainable later.</p><div class="tag-list"><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Supabase</span></div></article>
+            <article class="skill-card reveal"><span class="skill-number">04</span><h3>Languages</h3><p>Choosing the right language for clarity, safety, and the task at hand.</p><div class="tag-list"><span>JavaScript</span><span>TypeScript</span><span>SQL</span></div></article>
+            <article class="skill-card reveal"><span class="skill-number">05</span><h3>Frameworks</h3><p>Using proven frameworks to move quickly without cutting corners.</p><div class="tag-list"><span>React</span><span>Next.js</span><span>Express</span></div></article>
+            <article class="skill-card reveal"><span class="skill-number">06</span><h3>Tools &amp; cloud</h3><p>From first commit to production, keeping the workflow smooth.</p><div class="tag-list"><span>Git</span><span>Docker</span><span>Figma</span><span>AWS</span></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="section-wrap mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-32">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div class="section-heading reveal">
+            <span class="eyebrow">03 / SELECTED WORK</span>
+            <h2 class="section-title">A few things I’ve <span class="serif-italic">made.</span></h2>
+          </div>
+          <div class="project-filters reveal" role="group" aria-label="Filter projects">
+            <button class="filter-button active" data-filter="all" aria-pressed="true">All work</button>
+            <button class="filter-button" data-filter="web" aria-pressed="false">Web apps</button>
+            <button class="filter-button" data-filter="design" aria-pressed="false">Design</button>
+          </div>
+        </div>
+        <div class="project-grid mt-12 grid gap-x-7 gap-y-12 md:grid-cols-2">
+          <article class="project-card reveal" data-category="web">
+            <a href="project.html?id=fieldnotes" class="project-image project-image-green" aria-label="View Fieldnotes project details">
+              <div class="mock-browser"><div class="mock-top"><i></i><i></i><i></i><span>fieldnotes.app</span></div><div class="mock-content"><small>YOUR NEXT ADVENTURE STARTS HERE</small><strong>Make room<br />for outside.</strong><span>Discover trails worth remembering.</span><b>Explore trails&nbsp; ↗</b><div class="mock-landscape"><i></i><i></i><i></i></div></div></div>
+              <span class="project-arrow">↗</span>
+            </a>
+            <div class="project-info"><div><span class="project-type">FULL-STACK · 2025</span><h3>Fieldnotes</h3></div><a class="project-details-link" href="project.html?id=fieldnotes">View case study <span>↗</span></a></div>
+            <p class="project-description">A calm, community-powered way to find your next favorite trail and keep track of the ones you love.</p>
+            <div class="tag-list"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span></div>
+          </article>
+          <article class="project-card reveal" data-category="web">
+            <a href="project.html?id=goodthings" class="project-image project-image-yellow" aria-label="View Goodthings project details">
+              <div class="mock-dashboard"><div class="dash-side"><b>g.</b><span>◫</span><span>◷</span><span>◇</span><span>⚙</span></div><div class="dash-main"><small>MONDAY, MAY 12</small><h4>Good morning, Alex <span>✳</span></h4><p>Here’s the good stuff happening this week.</p><div class="dash-stats"><div><small>THIS MONTH</small><b>$2,840</b><span>↗ 12.8%</span></div><div><small>GOALS REACHED</small><b>8 <em>/ 10</em></b><span>You're on a roll</span></div></div><div class="dash-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+              <span class="project-arrow">↗</span>
+            </a>
+            <div class="project-info"><div><span class="project-type">PRODUCT DESIGN · 2024</span><h3>Goodthings</h3></div><a class="project-details-link" href="project.html?id=goodthings">View case study <span>↗</span></a></div>
+            <p class="project-description">A friendly personal finance dashboard that makes progress feel tangible, not intimidating.</p>
+            <div class="tag-list"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+          </article>
+          <article class="project-card reveal" data-category="design">
+            <a href="project.html?id=common-ground" class="project-image project-image-lilac" aria-label="View Common Ground project details">
+              <div class="community-card"><span class="community-stamp">COMMUNITY<br />GROWS HERE</span><small>A SPACE TO COME TOGETHER</small><strong>Common<br /><i>ground.</i></strong><p>Little gatherings. Big connections.</p><div class="community-avatars"><span>J</span><span>M</span><span>A</span><span>+</span></div></div>
+              <span class="project-arrow">↗</span>
+            </a>
+            <div class="project-info"><div><span class="project-type">WEB DESIGN · 2024</span><h3>Common Ground</h3></div><a class="project-details-link" href="project.html?id=common-ground">View case study <span>↗</span></a></div>
+            <p class="project-description">A warm, welcoming home for discovering neighborhood events and meeting your people.</p>
+            <div class="tag-list"><span>Astro</span><span>Tailwind CSS</span><span>Figma</span></div>
+          </article>
+          <article class="project-card reveal" data-category="web">
+            <a href="project.html?id=studio-notes" class="project-image project-image-blue" aria-label="View Studio Notes project details">
+              <div class="notes-ui"><div class="notes-sidebar"><b>notes<span>.</span></b><small>YOUR WORKSPACE</small><p>✳ &nbsp;All notes</p><p>♡ &nbsp;Favorites</p><small>COLLECTIONS</small><p>◌ &nbsp;Product ideas</p><p>◌ &nbsp;Reading list</p><p>◌ &nbsp;Things to try</p></div><div class="notes-page"><span>PRODUCT IDEAS &nbsp; / &nbsp; 04</span><h4>Small details,<br /><i>big feelings.</i></h4><p>The best products have a way of making you feel understood before you can explain why.</p><div class="notes-line"></div><small>May 08, 2025 &nbsp; · &nbsp; 4 min read</small></div></div>
+              <span class="project-arrow">↗</span>
+            </a>
+            <div class="project-info"><div><span class="project-type">FULL-STACK · 2023</span><h3>Studio Notes</h3></div><a class="project-details-link" href="project.html?id=studio-notes">View case study <span>↗</span></a></div>
+            <p class="project-description">A beautifully simple space for saving ideas, connecting dots, and making sense of it all.</p>
+            <div class="tag-list"><span>React</span><span>Express</span><span>PostgreSQL</span></div>
+          </article>
+        </div>
+        <div class="github-panel reveal">
+          <div><span class="eyebrow">OPEN SOURCE, OPEN MINDS</span><h3>More on GitHub</h3><p id="github-status">A few experiments and useful bits from my corner of the internet.</p></div>
+          <div id="github-repos" class="github-repos" aria-live="polite"></div>
+          <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noreferrer" class="button button-light">Visit GitHub <span>↗</span></a>
+        </div>
+      </section>
+
+      <section id="experience" class="experience-section">
+        <div class="mx-auto grid max-w-7xl gap-14 px-6 py-24 lg:grid-cols-[.8fr_1.2fr] lg:px-10 lg:py-32">
+          <div class="section-heading reveal">
+            <span class="eyebrow">04 / THE JOURNEY SO FAR</span>
+            <h2 class="section-title">A little context<br />for the <span class="serif-italic">work.</span></h2>
+            <p class="body-copy mt-5 max-w-sm">Every role has taught me something different. Here are a few chapters that shaped the way I build.</p>
+            <div class="education-card mt-10"><span class="eyebrow">ALSO LEARNING</span><h3>B.S. Computer Science</h3><p>Oregon State University · 2016–2020</p><div class="education-extra">Human-centered design · Distributed systems</div></div>
+          </div>
+          <div class="timeline reveal">
+            <article class="timeline-item"><div class="timeline-date">2023 — NOW <span>PORTLAND, OR · HYBRID</span></div><div class="timeline-main"><h3>Senior Software Engineer</h3><span class="timeline-company">Brightside Studio</span><p>Partner with a close-knit product team to take early-stage ideas from a whiteboard to production. Lead frontend architecture, mentor engineers, and keep accessibility part of the conversation from day one.</p><div class="tag-list"><span>React</span><span>TypeScript</span><span>Node.js</span></div></div></article>
+            <article class="timeline-item"><div class="timeline-date">2021 — 2023 <span>REMOTE · US</span></div><div class="timeline-main"><h3>Full-stack Developer</h3><span class="timeline-company">Goodwell Digital</span><p>Built and maintained customer-facing products for teams in education and climate tech. Helped improve core web vitals by 38% and introduced a component library that brought consistency across three products.</p><div class="tag-list"><span>Next.js</span><span>PostgreSQL</span><span>AWS</span></div></div></article>
+            <article class="timeline-item"><div class="timeline-date">2020 — 2021 <span>CORVALLIS, OR</span></div><div class="timeline-main"><h3>Developer &amp; Design Intern</h3><span class="timeline-company">Northstar Labs</span><p>Worked across design and engineering on small-business tools, learning to prototype, test with users, and deliver features in an iterative team.</p><div class="tag-list"><span>JavaScript</span><span>Figma</span><span>REST APIs</span></div></div></article>
+            <article class="timeline-item timeline-cert"><div class="timeline-date">2022 <span>CONTINUING EDUCATION</span></div><div class="timeline-main"><h3>Certifications &amp; learning</h3><p>AWS Certified Cloud Practitioner · AWS, 2024<br />Web Accessibility Specialist · W3C, 2022<br />Always learning the next useful thing.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section-wrap mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-28">
+        <div class="section-heading reveal">
+          <span class="eyebrow">05 / HOW I CAN HELP</span>
+          <h2 class="section-title">From first sketch to <span class="serif-italic">launch day.</span></h2>
+        </div>
+        <div class="services-grid mt-12 grid gap-0 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="service-card reveal"><span>01</span><h3>Web applications</h3><p>Useful, dependable products built around the needs of the people using them.</p></article>
+          <article class="service-card reveal"><span>02</span><h3>Frontend development</h3><p>Responsive, accessible interfaces with the right amount of polish.</p></article>
+          <article class="service-card reveal"><span>03</span><h3>Backend &amp; APIs</h3><p>Secure, well-structured services that keep your product moving.</p></article>
+          <article class="service-card reveal"><span>04</span><h3>Database design</h3><p>Thoughtful data architecture that makes future changes easier.</p></article>
+          <article class="service-card reveal"><span>05</span><h3>API integrations</h3><p>Connecting the tools and platforms your team already relies on.</p></article>
+          <article class="service-card reveal"><span>06</span><h3>Care &amp; maintenance</h3><p>Keeping existing websites healthy, current, and running smoothly.</p></article>
+        </div>
+      </section>
+
+      <section class="testimonial-section">
+        <div class="mx-auto max-w-4xl px-6 py-24 text-center lg:py-28">
+          <span class="eyebrow">KIND WORDS FROM GOOD PEOPLE</span>
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="testimonial-quote">“Jude has that rare mix of thoughtful engineering and genuine care for the people using what he builds. Our product is better — and our team is better — because he was part of it.”</blockquote>
+          <div class="testimonial-person"><span class="testimonial-avatar">AM</span><span><strong>Alex Morgan</strong><small>Product Lead, Brightside Studio</small></span></div>
+          <div class="testimonial-dots" aria-hidden="true"><i class="selected"></i><i></i><i></i></div>
+        </div>
+      </section>
+
+      <section id="journal" class="section-wrap mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-28">
+        <div class="flex flex-wrap items-end justify-between gap-5">
+          <div class="section-heading reveal"><span class="eyebrow">06 / NOTES FROM THE PROCESS</span><h2 class="section-title">A few things I’ve <span class="serif-italic">learned.</span></h2></div>
+          <a href="#journal" class="text-link reveal">More writing soon <span>↗</span></a>
+        </div>
+        <div class="journal-grid mt-10 grid gap-5 md:grid-cols-3">
+          <button class="article-card reveal" data-article="1"><span class="article-art article-art-orange"><i>↗</i><b>Make it<br />make sense.</b></span><span class="article-meta">DESIGN THINKING &nbsp;·&nbsp; 6 MIN READ</span><strong>Simple is a feature, not a shortcut.</strong><span class="article-link">Read the note <i>↗</i></span></button>
+          <button class="article-card reveal" data-article="2"><span class="article-art article-art-blue"><i>✳</i><b>Websites<br />for everyone.</b></span><span class="article-meta">ACCESSIBILITY &nbsp;·&nbsp; 8 MIN READ</span><strong>Making accessibility part of how we build.</strong><span class="article-link">Read the note <i>↗</i></span></button>
+          <button class="article-card reveal" data-article="3"><span class="article-art article-art-green"><i>⌘</i><b>Good code<br />is a team sport.</b></span><span class="article-meta">ENGINEERING &nbsp;·&nbsp; 5 MIN READ</span><strong>A few thoughts on giving better code reviews.</strong><span class="article-link">Read the note <i>↗</i></span></button>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <div class="mx-auto grid max-w-7xl gap-14 px-6 py-24 lg:grid-cols-[.9fr_1.1fr] lg:px-10 lg:py-28">
+          <div class="contact-copy reveal">
+            <span class="eyebrow">07 / YOUR TURN</span>
+            <h2 class="section-title">Have a good one<br />in <span class="serif-italic">mind?</span></h2>
+            <p class="body-copy mt-5 max-w-md">Big idea, small question, or just want to say hi? I’d love to hear what you’re working on.</p>
+            <a class="contact-email" href="mailto:judeidemudia@gmail.com">judeidemudia@gmail.com <span>↗</span></a>
+            <div class="contact-extras"><a href="https://wa.me/15550142738" target="_blank" rel="noreferrer"><span>WHATSAPP</span>+1 (555) 014-2738 ↗</a><p><span>BASED IN</span>Portland, Oregon · Open to remote</p></div>
+            <div class="social-links contact-social"><a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a><a href="mailto:judeidemudia@gmail.com" aria-label="Email">✉</a></div>
+          </div>
+          <form id="contact-form" class="contact-form reveal" action="https://formsubmit.co/judeidemudia@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New portfolio inquiry" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
+            <div class="form-intro"><span class="eyebrow">TELL ME A LITTLE ABOUT IT</span><span class="form-step">01 — 03</span></div>
+            <label for="contact-name">Your name</label><input id="contact-name" name="name" type="text" placeholder="How should I address you?" autocomplete="name" required />
+            <label for="contact-email">Email address</label><input id="contact-email" name="email" type="email" placeholder="you@somewhere.com" autocomplete="email" required />
+            <label for="contact-message">What are you thinking?</label><textarea id="contact-message" name="message" rows="3" placeholder="A little about your project, timeline, or big idea..." required></textarea>
+            <button class="button button-dark form-submit" type="submit"><span class="submit-label">Send me a note</span><span aria-hidden="true">↗</span></button>
+            <p id="form-status" class="form-status" role="status">Your message will be sent directly to my inbox.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-5 px-6 py-7 lg:px-10">
+        <a href="#home" class="brand font-display">j<span>.</span>lee</a>
+        <p>Made with intention <span>✳</span> and a little too much coffee.</p>
+        <div class="footer-right"><span>© <span id="year"></span> Jordan Lee</span><a href="#home" class="back-top">Back to top ↑</a><a href="404.html" class="footer-404">404</a></div>
+      </div>
+    </footer>
+
+    <dialog id="article-dialog" class="article-dialog">
+      <button class="dialog-close" aria-label="Close article">×</button>
+      <span class="eyebrow" id="dialog-category"></span>
+      <h2 id="dialog-title"></h2>
+      <div id="dialog-content" class="dialog-content"></div>
+      <p class="dialog-signoff">— Jude <span>✳</span></p>
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>

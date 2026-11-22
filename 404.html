@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#f7f7f2" />
+    <title>Page not found — Jordan Lee</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { paper: "#f7f7f2", ink: "#19251f", moss: "#255744", muted: "#6b746e", line: "#e5e7df" }, fontFamily: { sans: ["DM Sans", "sans-serif"], display: ["Manrope", "sans-serif"], mono: ["DM Mono", "monospace"] } } };</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-paper font-sans text-ink antialiased">
+    <header class="site-header"><nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10"><a href="index.html" class="brand font-display">j<span>.</span>lee</a><span class="eyebrow">A LITTLE DETOUR</span></nav></header>
+    <main class="not-found"><span class="not-found-number">404</span><span class="eyebrow">THIS PAGE TOOK A WRONG TURN</span><h1>Nothing to see<br /><i>over here.</i></h1><p>Maybe the link is a little out of date. Let’s get you back to somewhere useful.</p><a class="button button-dark" href="index.html">Back to the good stuff <span>↗</span></a></main>
+    <footer class="site-footer"><div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-5 px-6 py-7 lg:px-10"><a href="index.html" class="brand font-display">j<span>.</span>lee</a><p>Made with intention <span>✳</span> and a little too much coffee.</p><span class="text-sm text-muted">© <span id="year"></span> Jordan Lee</span></div></footer>
+    <script>
+      if (localStorage.getItem("portfolio-theme") === "dark") document.body.classList.add("dark-mode");
+      document.querySelector("#year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
