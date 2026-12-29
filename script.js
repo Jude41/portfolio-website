@@ -1,33 +1,3 @@
-const titles = ["full-stack developer", "thoughtful problem solver", "curious builder"];
-const titleElement = document.querySelector("#typed-title");
-let titleIndex = 0;
-let characterIndex = titles[0].length;
-let deleting = false;
-
-function typeTitle() {
-  const currentTitle = titles[titleIndex];
-  if (deleting) {
-    characterIndex -= 1;
-    titleElement.textContent = currentTitle.slice(0, characterIndex);
-  } else {
-    characterIndex += 1;
-    titleElement.textContent = currentTitle.slice(0, characterIndex);
-  }
-
-  let delay = deleting ? 38 : 72;
-  if (!deleting && characterIndex === currentTitle.length) {
-    deleting = true;
-    delay = 1700;
-  } else if (deleting && characterIndex === 0) {
-    deleting = false;
-    titleIndex = (titleIndex + 1) % titles.length;
-    delay = 300;
-  }
-  window.setTimeout(typeTitle, delay);
-}
-
-window.setTimeout(typeTitle, 1900);
-
 const menuToggle = document.querySelector("#menu-toggle");
 const navLinks = document.querySelector("#nav-links");
 menuToggle.addEventListener("click", () => {
@@ -65,102 +35,32 @@ const revealObserver = new IntersectionObserver((entries, observer) => {
 }, { threshold: 0.12 });
 document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
 
-document.querySelectorAll(".filter-button").forEach((button) => {
-  button.addEventListener("click", () => {
-    const filter = button.dataset.filter;
-    document.querySelectorAll(".filter-button").forEach((item) => {
-      const active = item === button;
-      item.classList.toggle("active", active);
-      item.setAttribute("aria-pressed", String(active));
-    });
-    document.querySelectorAll(".project-card").forEach((project) => {
-      project.classList.toggle("is-hidden", filter !== "all" && project.dataset.category !== filter);
-    });
-  });
-});
-
 const resumeText = `JUDE PRAISE
-Full-stack Developer
-Kano, Nigeria | judeidemudia@gmail.com
+Software Developer
+Kano, Nigeria | judeidemudia@gmail.com | https://github.com/Jude41
 
 PROFILE
-Product-minded software developer with 5+ years of experience creating useful, accessible web products. Enjoys turning complex ideas into clear, human-centered experiences.
+Software developer building web products and exploring application, AI, mobile, and cloud projects. Public work and repository details: https://github.com/Jude41
 
-EXPERIENCE
-Senior Software Engineer | Brightside Studio | 2023–Present
-Lead frontend architecture, mentor engineers, and partner with product teams to bring ideas from prototype to production.
+PROJECT AREAS
+E-commerce, fintech, AI tools, mobile applications, VPN products, and cloud infrastructure.
 
-Full-stack Developer | Goodwell Digital | 2021–2023
-Built products for education and climate tech teams. Improved core web vitals by 38% and introduced a shared component library.
+TECHNOLOGIES SEEN IN PUBLIC REPOSITORIES
+JavaScript, TypeScript, React Native, Expo, Next.js, Node.js, PostgreSQL, and Fastify.
 
-Developer & Design Intern | Northstar Labs | 2020–2021
-Contributed to small-business tools across design and engineering.
-
-EDUCATION
-B.S. Computer Science | Oregon State University | 2016–2020
-
-SKILLS
-JavaScript, TypeScript, React, Next.js, Node.js,PostgreSQL, MongoDB, AWS, Docker, accessibility, API design`;
+PRIVATE PROJECT
+foodie_app — source and details shared on request.`;
 
 document.querySelector("#download-cv").addEventListener("click", () => {
   const file = new Blob([resumeText], { type: "text/plain;charset=utf-8" });
   const url = URL.createObjectURL(file);
   const download = document.createElement("a");
   download.href = url;
-  download.download = "Jude-Praise-Resume.txt";
+  download.download = "Jude-Praise-Profile.txt";
   document.body.append(download);
   download.click();
   download.remove();
   URL.revokeObjectURL(url);
-});
-
-const articles = {
-  1: {
-    category: "DESIGN THINKING · 6 MIN READ",
-    title: "Simple is a feature, not a shortcut.",
-    paragraphs: [
-      "The most useful things often look obvious in hindsight. That feeling of ease is not an accident; it comes from asking better questions, removing the things that get in the way, and caring about the details that help people find their footing.",
-      "Simplicity does not mean doing less work. It means doing the work to understand what matters, then making that important thing easier to reach. Sometimes that takes more prototypes, more listening, and a few uncomfortable conversations about what not to build.",
-      "I try to keep one question close throughout a project: what is the smallest, clearest way to make this genuinely useful? It is a good starting point, even when the answer turns out to be complicated."
-    ]
-  },
-  2: {
-    category: "ACCESSIBILITY · 8 MIN READ",
-    title: "Making accessibility part of how we build.",
-    paragraphs: [
-      "Accessibility works best when it is part of the first conversation, not a final checklist. Early choices about structure, contrast, keyboard interactions, and content shape the whole experience.",
-      "That can be as practical as testing a new flow with a keyboard before it ships, using semantic HTML instead of recreating controls, or asking whose needs have not made it into the room yet.",
-      "No single audit makes a product accessible to everyone. But small, deliberate habits across a team make the next decision better — and make the web a little more welcoming."
-    ]
-  },
-  3: {
-    category: "ENGINEERING · 5 MIN READ",
-    title: "A few thoughts on giving better code reviews.",
-    paragraphs: [
-      "A good review helps a teammate move forward. It starts with curiosity: what is this change trying to do, what constraints shaped it, and what feedback would make the next version better?",
-      "I try to separate must-fix issues from preferences, explain the reason behind a suggestion, and call out the clever bits too. A review is an opportunity to share context, not just point at lines.",
-      "The best teams make reviews feel like collaboration rather than a gate. That takes practice, clear expectations, and a little generosity on all sides."
-    ]
-  }
-};
-
-const articleDialog = document.querySelector("#article-dialog");
-document.querySelectorAll(".article-card").forEach((card) => {
-  card.addEventListener("click", () => {
-    const article = articles[card.dataset.article];
-    document.querySelector("#dialog-category").textContent = article.category;
-    document.querySelector("#dialog-title").textContent = article.title;
-    document.querySelector("#dialog-content").replaceChildren(...article.paragraphs.map((text) => {
-      const paragraph = document.createElement("p");
-      paragraph.textContent = text;
-      return paragraph;
-    }));
-    articleDialog.showModal();
-  });
-});
-document.querySelector(".dialog-close").addEventListener("click", () => articleDialog.close());
-articleDialog.addEventListener("click", (event) => {
-  if (event.target === articleDialog) articleDialog.close();
 });
 
 const contactForm = document.querySelector("#contact-form");
@@ -208,31 +108,92 @@ contactForm.addEventListener("submit", async (event) => {
   }
 });
 
-async function loadGitHubRepos() {
-  const username = document.body.dataset.githubUser;
-  if (!username || username === "YOUR_GITHUB_USERNAME") return;
-  const status = document.querySelector("#github-status");
-  const repoContainer = document.querySelector("#github-repos");
-  status.textContent = "Loading selected public repositories…";
-  try {
-    const response = await fetch(`https://api.github.com/users/${encodeURIComponent(username)}/repos?sort=updated&per_page=3`);
-    if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
-    const repos = await response.json();
-    repoContainer.replaceChildren(...repos.slice(0, 3).map((repo) => {
-      const link = document.createElement("a");
-      link.className = "github-repo";
-      link.href = repo.html_url;
-      link.target = "_blank";
-      link.rel = "noreferrer";
-      link.textContent = `${repo.name}${repo.language ? ` · ${repo.language}` : ""}`;
-      return link;
-    }));
-    status.textContent = repos.length ? "Recently updated public repositories." : "No public repositories to show just yet.";
-  } catch (error) {
-    status.textContent = "GitHub repositories are unavailable right now. You can still explore my profile.";
-    console.error("Could not load GitHub repositories:", error);
+const projects = [{
+  name: "foodie_app",
+  description: "Private project; further details are available on request.",
+  private: true
+}, {
+  name: "MenoraSMS",
+  description: "View the repository for source code and project details.",
+  repositoryUrl: "https://github.com/Jude41/MenoraSMS"
+}, {
+  name: "Yandutse School Portal",
+  description: "View the repository for source code and project details.",
+  repositoryUrl: "https://github.com/Jude41/yandutse-school-portal"
+}];
+const projectColors = ["green", "yellow", "lilac", "blue"];
+const projectGrid = document.querySelector("#project-grid");
+
+function createProjectCard(project, index) {
+  const isPrivate = Boolean(project.private);
+  const card = document.createElement("article");
+  card.className = "project-card reveal is-visible";
+
+  const artwork = document.createElement(isPrivate ? "div" : "a");
+  artwork.className = `project-image project-repo-art project-image-${projectColors[index % projectColors.length]}`;
+  if (!isPrivate) {
+    artwork.href = project.repositoryUrl;
+    artwork.target = "_blank";
+    artwork.rel = "noreferrer";
+    artwork.setAttribute("aria-label", `Open the ${project.name} GitHub repository`);
   }
+
+  const label = document.createElement("span");
+  label.className = "project-repo-label";
+  label.textContent = isPrivate ? "PRIVATE PROJECT" : "GITHUB REPOSITORY";
+  const name = document.createElement("strong");
+  name.textContent = project.name;
+  const action = document.createElement("span");
+  action.className = "project-repo-action";
+  action.textContent = isPrivate ? "Details available on request" : "Open repository ↗";
+  artwork.append(label, name, action);
+
+  const info = document.createElement("div");
+  info.className = "project-info";
+  const heading = document.createElement("div");
+  const type = document.createElement("span");
+  type.className = "project-type";
+  type.textContent = isPrivate ? "PRIVATE PROJECT" : "REPOSITORY";
+  const title = document.createElement("h3");
+  title.textContent = project.name;
+  heading.append(type, title);
+
+  const links = document.createElement("div");
+  links.className = "project-links";
+  if (isPrivate) {
+    const contactLink = document.createElement("a");
+    contactLink.className = "project-details-link";
+    contactLink.href = "mailto:judeidemudia@gmail.com?subject=Question%20about%20foodie_app";
+    contactLink.textContent = "Ask about this project ↗";
+    links.append(contactLink);
+  } else {
+    const repoLink = document.createElement("a");
+    repoLink.className = "project-details-link";
+    repoLink.href = project.repositoryUrl;
+    repoLink.target = "_blank";
+    repoLink.rel = "noreferrer";
+    repoLink.textContent = "View repository ↗";
+    links.append(repoLink);
+  }
+  info.append(heading, links);
+
+  const description = document.createElement("p");
+  description.className = "project-description";
+  description.textContent = project.description || "Open the repository to explore its code and documentation.";
+
+  const tags = document.createElement("div");
+  tags.className = "tag-list";
+  if (isPrivate) {
+    const visibility = document.createElement("span");
+    visibility.textContent = "Details on request";
+    tags.append(visibility);
+  }
+
+  card.append(artwork, info, description);
+  if (tags.childElementCount) card.append(tags);
+  return card;
 }
-loadGitHubRepos();
+
+projectGrid.replaceChildren(...projects.map(createProjectCard));
 
 document.querySelector("#year").textContent = new Date().getFullYear();
