@@ -79,9 +79,9 @@ document.querySelectorAll(".filter-button").forEach((button) => {
   });
 });
 
-const resumeText = `JORDAN LEE
+const resumeText = `JUDE PRAISE
 Full-stack Developer
-Portland, Oregon | judeidemudia@gmail.com
+Kano, Nigeria | judeidemudia@gmail.com
 
 PROFILE
 Product-minded software developer with 5+ years of experience creating useful, accessible web products. Enjoys turning complex ideas into clear, human-centered experiences.
@@ -100,14 +100,14 @@ EDUCATION
 B.S. Computer Science | Oregon State University | 2016–2020
 
 SKILLS
-JavaScript, TypeScript, React, Next.js, Node.js, Python, PostgreSQL, MongoDB, AWS, Docker, accessibility, API design`;
+JavaScript, TypeScript, React, Next.js, Node.js,PostgreSQL, MongoDB, AWS, Docker, accessibility, API design`;
 
 document.querySelector("#download-cv").addEventListener("click", () => {
   const file = new Blob([resumeText], { type: "text/plain;charset=utf-8" });
   const url = URL.createObjectURL(file);
   const download = document.createElement("a");
   download.href = url;
-  download.download = "Jordan-Lee-Resume.txt";
+  download.download = "Jude-Praise-Resume.txt";
   document.body.append(download);
   download.click();
   download.remove();
